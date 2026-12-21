@@ -2,12 +2,12 @@
 
 <div align="center">
 
-![Project](https://img.shields.io/badge/project-My%20HashedDuck-FFD966?style=flat-square)
-![Platform](https://img.shields.io/badge/platform-web-7198E6?style=flat-square)
-![Open Source](https://img.shields.io/badge/open%20source-yes-9AD8B1?style=flat-square)
-![Purpose](https://img.shields.io/badge/purpose-academic-F2A5A0?style=flat-square)
-![Version](https://img.shields.io/badge/version-0.0.0-blue?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+![Project](https://img.shields.io/badge/project-HashedDuck-2447ED?style=flat-square)
+![Platform](https://img.shields.io/badge/platform-web-3784AD?style=flat-square)
+![Open Source](https://img.shields.io/badge/open%20source-yes-879442?style=flat-square)
+![Purpose](https://img.shields.io/badge/purpose-academic-B96B50?style=flat-square)
+![Version](https://img.shields.io/badge/version-0.0.0-D8A85F?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-527D68?style=flat-square)
 
 </div>
 
