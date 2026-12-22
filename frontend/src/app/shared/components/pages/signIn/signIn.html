@@ -1,0 +1,25 @@
+<h2 id="sign-in-title">Sign in</h2>
+
+<form id="sign-in-form">
+    <article class="input-article">
+        <input required type="text" placeholder="Username..." pattern="^\w[a-zA-Z0-9_]{2,}$" />
+        <label>Username</label>
+    </article>
+
+    <article class="input-article">
+        <input type="email" placeholder="your.email@domain.com" />
+        <label>Email</label>
+    </article>
+
+    <article class="input-article">
+        <input required type="password" pattern="^[a-zA-Z0-9!@#~$%&\^+\-_*.,:;]{8,}$" />
+        <label>Password</label>
+    </article>
+
+    <article class="input-article">
+        <input required type="password" pattern="^[a-zA-Z0-9!@#~$%&\^+\-_*.,:;]{8,}$" />
+        <label>Verify password</label>
+    </article>
+
+    <input type="submit" value="Sign in" />
+</form>

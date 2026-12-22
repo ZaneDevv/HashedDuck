@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 import Logo from "../../shared/components/logo/logo";
 
@@ -11,5 +12,8 @@ import Logo from "../../shared/components/logo/logo";
 })
 export default class Header
 {
-    
+    constructor(public router: Router)
+    {
+        
+    }
 }

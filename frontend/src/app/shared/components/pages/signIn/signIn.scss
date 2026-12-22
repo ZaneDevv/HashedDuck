@@ -1,0 +1,68 @@
+@use "../../../../../styles/mixins/buttons.scss" as buttons-mixins;
+
+#sign-in-title {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#sign-in-form {
+    background-color: var(--color-surface);
+
+    border-radius: 20px;
+    border: 3px solid var(--color-border);
+
+    margin-left: auto;
+    margin-right: auto;
+
+    width: 100%;
+    max-width: 500px;
+
+    padding: 1rem;
+
+    input[type="submit"] {
+        @include buttons-mixins.button-style;
+
+        font-size: 1.2rem;
+
+        width: 50%;
+
+        margin-left: auto;
+        margin-right: auto;
+        
+        display: block;
+    }
+
+    .input-article {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+        
+        label {
+            grid-row-end: 1;
+
+            font-size: 1.1rem;
+
+            margin-bottom: 1rem;
+        }
+
+        input {
+            padding: 0.5rem;
+            
+            border-radius: 8px;
+            border: 2px solid var(--color-input-border);
+        }
+
+        input:focus {
+            outline: 0;
+            border-color: var(--color-focus);
+        }
+    
+        input:is(input[required]) + label::after {
+            content: '*';
+    
+            color: var(--color-primary);
+            
+            font-weight: bolder;
+        }
+    }
+}

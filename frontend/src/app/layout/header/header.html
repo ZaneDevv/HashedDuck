@@ -1,5 +1,5 @@
 <article id="header">
-    <section id="header-logo">
+    <section id="header-logo" title="Go back to home page" (click)="this.router.navigate(['/'])">
         <section>
             <app-logo />
         </section>
@@ -7,5 +7,5 @@
         <h1>Hashed Duck</h1>
     </section>
     
-    <button title="Sign in" id="sign-in-button">Sign in</button>
+    <button title="Sign in" id="sign-in-button" (click)="this.router.navigate(['/sign-in'])">Sign in</button>
 </article>

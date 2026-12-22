@@ -1,3 +1,5 @@
+@use "../../../styles/mixins/buttons.scss" as buttons-mixins;
+
 #header {
     display: flex;
     flex-direction: row;
@@ -5,6 +7,8 @@
 }
 
 #header-logo {
+    cursor: pointer;
+
     height: 40px;
     max-width: 50%;
 
@@ -29,22 +33,5 @@
 }
 
 #sign-in-button {
-    font-weight: bolder;
-
-    cursor: pointer;
-    margin: 0;
-
-    border: 0;
-    border-radius: 10px;
-
-    padding: 0.5rem;
-
-    color: var(--color-surface);
-    background-color: var(--color-primary);
-
-    transition: 100ms ease-in-out background-color;
-
-    &:hover {
-        background-color: var(--color-primary-hover);
-    }
+    @include buttons-mixins.button-style;
 }
