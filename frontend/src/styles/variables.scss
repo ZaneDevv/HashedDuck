@@ -1,0 +1,89 @@
+:root {
+    color-scheme: light;
+
+    --light-color-background: hsl(32.73, 52.38%, 95.88%);
+    --light-color-surface: hsl(30, 100%, 98.43%);
+    --light-color-surface-secondary: hsl(20.63, 51.61%, 87.84%);
+
+    --light-color-text: hsl(336.92, 13.13%, 19.41%);
+    --light-color-text-secondary: hsl(13.85, 14.61%, 34.9%);
+    --light-color-text-muted: hsl(20, 11.79%, 44.9%);
+
+    --light-color-primary: hsl(13.33, 42.49%, 45.69%);
+    --light-color-primary-hover: hsl(13.26, 44.33%, 38.04%);
+    --light-color-on-primary: hsl(0, 0%, 100%);
+    --light-color-accent: hsl(36.2, 60.8%, 60.98%);
+    --light-color-accent-secondary: hsl(31.46, 52.82%, 61.76%);
+
+    --light-color-border: hsl(26.4, 33.33%, 85.29%);
+    --light-color-input-border: hsl(17.84, 19.79%, 63.33%);
+    --light-color-focus: hsl(13.33, 42.49%, 45.69%);
+
+    --light-color-success: hsl(75.74, 36.09%, 33.14%);
+    --light-color-success-background: hsl(69.23, 33.33%, 84.71%);
+    --light-color-error: hsl(2.65, 48.92%, 45.29%);
+    --light-color-warning: hsl(33.6, 69.06%, 35.49%);
+
+    --light-logo-body: hsl(13.33, 42.49%, 45.69%);
+    --light-logo-beak: hsl(36.2, 60.8%, 60.98%);
+    --light-logo-accent: hsl(31.46, 52.82%, 61.76%);
+    --light-logo-eye: hsl(32.73, 52.38%, 95.88%);
+
+
+    --dark-color-background: hsl(240, 8.33%, 4.71%);
+    --dark-color-surface: hsl(260, 6.98%, 8.43%);
+    --dark-color-surface-secondary: hsl(260, 5.26%, 11.18%);
+
+    --dark-color-text: hsl(27.27, 31.43%, 93.14%);
+    --dark-color-text-secondary: hsl(24.71, 12.23%, 72.75%);
+    --dark-color-text-muted: hsl(20, 4.81%, 63.33%);
+
+    --dark-color-primary: hsl(36.2, 60.8%, 60.98%);
+    --dark-color-primary-hover: hsl(35.36, 69.14%, 68.24%);
+    --dark-color-on-primary: hsl(240, 8.33%, 4.71%);
+    --dark-color-accent: hsl(16.36, 42.72%, 59.61%);
+    --dark-color-accent-secondary: hsl(31.46, 52.82%, 61.76%);
+
+    --dark-color-border: hsl(300, 3.61%, 16.27%);
+    --dark-color-input-border: hsl(334.29, 3.38%, 40.59%);
+    --dark-color-focus: hsl(36.2, 60.8%, 60.98%);
+
+    --dark-color-success: hsl(66.75, 33.06%, 52.55%);
+    --dark-color-success-background: hsl(75, 20%, 15.69%);
+    --dark-color-error: hsl(4.86, 64.91%, 66.47%);
+    --dark-color-warning: hsl(38.64, 68.6%, 66.27%);
+
+    --dark-logo-body: hsl(16.36, 42.72%, 59.61%);
+    --dark-logo-beak: hsl(36.2, 60.8%, 60.98%);
+    --dark-logo-accent: hsl(31.46, 52.82%, 61.76%);
+    --dark-logo-eye: hsl(27.27, 31.43%, 93.14%);
+
+
+    --color-background: light-dark(var(--light-color-background), var(--dark-color-background));
+    --color-surface: light-dark(var(--light-color-surface), var(--dark-color-surface));
+    --color-surface-secondary: light-dark(var(--light-color-surface-secondary), var(--dark-color-surface-secondary));
+
+    --color-text: light-dark(var(--light-color-text), var(--dark-color-text));
+    --color-text-secondary: light-dark(var(--light-color-text-secondary), var(--dark-color-text-secondary));
+    --color-text-muted: light-dark(var(--light-color-text-muted), var(--dark-color-text-muted));
+
+    --color-primary: light-dark(var(--light-color-primary), var(--dark-color-primary));
+    --color-primary-hover: light-dark(var(--light-color-primary-hover), var(--dark-color-primary-hover));
+    --color-on-primary: light-dark(var(--light-color-on-primary), var(--dark-color-on-primary));
+    --color-accent: light-dark(var(--light-color-accent), var(--dark-color-accent));
+    --color-accent-secondary: light-dark(var(--light-color-accent-secondary), var(--dark-color-accent-secondary));
+
+    --color-border: light-dark(var(--light-color-border), var(--dark-color-border));
+    --color-input-border: light-dark(var(--light-color-input-border), var(--dark-color-input-border));
+    --color-focus: light-dark(var(--light-color-focus), var(--dark-color-focus));
+
+    --color-success: light-dark(var(--light-color-success), var(--dark-color-success));
+    --color-success-background: light-dark(var(--light-color-success-background), var(--dark-color-success-background));
+    --color-error: light-dark(var(--light-color-error), var(--dark-color-error));
+    --color-warning: light-dark(var(--light-color-warning), var(--dark-color-warning));
+
+    --logo-body: light-dark(var(--light-logo-body), var(--dark-logo-body));
+    --logo-beak: light-dark(var(--light-logo-beak), var(--dark-logo-beak));
+    --logo-accent: light-dark(var(--light-logo-accent), var(--dark-logo-accent));
+    --logo-eye: light-dark(var(--light-logo-eye), var(--dark-logo-eye));
+}
