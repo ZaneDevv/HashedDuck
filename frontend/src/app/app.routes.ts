@@ -1,3 +1,7 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+import SignIn from './shared/components/pages/signIn/signIn';
+
+export const routes: Routes = [
+    {path: "sign-in", component: SignIn}
+];

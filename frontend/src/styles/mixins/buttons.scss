@@ -1,0 +1,20 @@
+@mixin button-style {
+    border: 0;
+    border-radius: 10px;
+
+    padding: 0.5rem;
+
+    font-weight: bolder;
+
+    cursor: pointer;
+    margin: 0;
+    
+    color: var(--color-surface);
+    background-color: var(--color-primary);
+
+    transition: 100ms ease-in-out background-color;
+
+    &:hover {
+        background-color: var(--color-primary-hover);
+    }
+}
