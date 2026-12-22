@@ -1,0 +1,22 @@
+#header-logo {
+    height: 40px;
+
+    display: flex;
+    flex-direction: row;
+
+    section {
+        height: 100%;
+        width: auto;
+
+        aspect-ratio: 1 / 1;
+    }
+
+    h1 {
+        display: none;
+        height: 100%;
+
+        @media (min-width: 414px) {
+            display: block;
+        }
+    }
+}

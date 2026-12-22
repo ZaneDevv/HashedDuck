@@ -1,0 +1,8 @@
+<picture class="logo-picture">
+    @for (image of logos; track image.mime)
+    {
+        <source [srcset]="image.path" [type]="image.mime">
+    }
+
+    <img [src]="logos[1].path" alt="Hashed Duck">
+</picture>
