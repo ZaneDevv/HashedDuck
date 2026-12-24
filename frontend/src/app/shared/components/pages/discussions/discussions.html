@@ -1,0 +1,16 @@
+<h2>Discussions</h2>
+
+<section id="discussions-list">
+    @for (discussion of discussions; track discussion.id)
+    {
+        <article class="discussion" [title]="discussion.title">
+            <h3 class="discussion-title">{{ discussion.title }}</h3>
+            <p class="discussion-overview">{{ discussion.description }}</p>
+            
+            <section class="discussion-publisher-account">
+                <img class="discussion-user-profile" [alt]="`${discussion.username}'s profile image`" [src]="discussion.profileImage" [title]="`${discussion.username}'s profile image`">
+                <p class="discussion-username">{{ discussion.username }}</p>
+            </section>
+        </article>
+    }
+</section>

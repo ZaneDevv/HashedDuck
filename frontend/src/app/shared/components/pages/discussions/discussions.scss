@@ -1,0 +1,40 @@
+$profile-picture-size: 40px;
+$profile-picture-name-margin: 1rem;
+
+#discussions-list {
+    margin-top: 1rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    .discussion {
+        cursor: pointer;
+        
+        width: 100%;
+
+        padding: 1rem;
+
+        border-radius: 15px;
+        background-color: var(--color-surface);
+    
+        .discussion-publisher-account {
+            margin-top: 1rem;
+
+            display: flex;
+            flex-direction: row;
+
+            .discussion-user-profile {
+                border-radius: 50%;
+        
+                height: $profile-picture-size;
+                width: calc(height);
+            }
+
+            .discussion-username {
+                margin-left: $profile-picture-name-margin;
+                width: calc(100% - $profile-picture-size - $profile-picture-name-margin);
+            }
+        }
+    }
+}
